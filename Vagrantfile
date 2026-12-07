@@ -1,6 +1,6 @@
 Vagrant.configure("2") do |config|
   config.vm.box = "sposdk/osy-firewall"
-  config.vm.box_url = "https://raw.githubusercontent.com/sposdknl/osy-firewall/main/firewall.json"
+  config.vm.box_url = File.expand_path("firewall.json", __dir__)
   config.vm.box_version = "2.9.2"
   config.vm.communicator = "none"
   config.vm.synced_folder ".", "/vagrant", disabled: true
