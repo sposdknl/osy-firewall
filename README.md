@@ -9,8 +9,10 @@ S nainstalovaným VirtualBoxem a Vagrantem spusťte:
 ```sh
 git clone https://github.com/sposdknl/osy-firewall.git
 cd osy-firewall
-vagrant up --provider=virtualbox
+VAGRANT_EXPERIMENTAL=none_communicator vagrant up --provider=virtualbox
 ```
+
+Vagrant 2.4.9 vyžaduje tuto proměnnou pro zapnutí komunikátoru `none`. Pro příkazy Vagrantu v PowerShellu ji nejdřív nastavte příkazem `$env:VAGRANT_EXPERIMENTAL = "none_communicator"`.
 
 Při prvním spuštění Vagrant načte místní katalog `firewall.json`, stáhne box z GitHub Releases a ověří jeho SHA-256. Po startu otevřete WebGUI na <https://127.0.0.1:8443>. Přihlašovací údaje obdržíte při výuce. Konzole firewallu se otevře ve VirtualBoxu.
 
