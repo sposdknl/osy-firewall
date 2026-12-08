@@ -1,8 +1,8 @@
-# Firewall pro výuku OSY na SPOS DK
+# Firewall lab pro OSY na SPOŠ DK
 
-![Vagrant stáhne box z GitHub Release, spustí pfSense CE 2.9.2 ve VirtualBoxu a zpřístupní WebGUI na 127.0.0.1:8443](assets/vagrant-pfsense-workflow.png)
+![Výukový firewall lab SPOŠ DK pro OSY: Vagrant spouští VirtualBox s pfSense CE a WebGUI na 127.0.0.1:8443](assets/vagrant-pfsense-workflow.png)
 
-Virtuální stroj s pfSense CE 2.9.2 pro Vagrant a VirtualBox na počítačích s procesorem x86-64.
+Výukový projekt [SPOŠ Dvůr Králové nad Labem](https://sposdk.cz/) pro OSY: virtuální stroj s pfSense CE 2.9.2 spouštěný pomocí Vagrantu a VirtualBoxu na počítačích s procesorem x86-64.
 
 ## Spuštění
 
