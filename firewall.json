@@ -3,6 +3,19 @@
   "description": "Firewall s pfSense CE pro výuku OSY na SPOS DK",
   "versions": [
     {
+      "version": "2.9.3",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "url": "https://github.com/sposdknl/osy-firewall/releases/download/v2.9.3/osy-firewall-2.9.3-virtualbox-amd64.box",
+          "checksum_type": "sha256",
+          "checksum": "ca2b3f2edd6a11be490054ec2c380e50c78397dd6671f42ad7930070b07289ce"
+        }
+      ]
+    },
+    {
       "version": "2.9.2",
       "providers": [
         {
